@@ -1,0 +1,2 @@
+temperature_mean,temperature_std,temperature_missing,humidity_mean,humidity_std,humidity_missing,gas_mean,gas_std,gas_missing,smoke_mean,smoke_std,smoke_missing,distance_mean,distance_std,distance_missing
+31.92937593,0.824155718,0,74.12864785,2.156748626,0,502.3675632,72.48520385,0,102.7545765,28.64148178,0,386.4524642,14.72541918,0
